@@ -8,11 +8,11 @@
     "CNY": 4437.0,
     "TRY": 582.0,
     "GRAM18": 2614990.0,
-    "MESGHAL": 11327900.0,
+    "MESGHAL": 11328300.0,
     "XAU": {
       "usd_per_ounce": 3688.67,
       "local_per_ounce": 108447041.06,
-      "local_per_mesghal": 11327900.0,
+      "local_per_mesghal": 11328300.0,
       "local_per_gram_18k": 2614990.0,
       "mesghal_source": "ajax.json"
     },
