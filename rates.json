@@ -2,25 +2,25 @@
   "success": true,
   "source": "tgju.org unofficial ajax.json (Toman)",
   "rates": {
-    "USD": 28850.0,
-    "EUR": 31620.0,
-    "AED": 7980.8,
-    "CNY": 4382.0,
-    "TRY": 571.0,
-    "GRAM18": 2557250.0,
-    "MESGHAL": 11076700.0,
+    "USD": 28520.0,
+    "EUR": 30821.0,
+    "AED": 7808.7,
+    "CNY": 4277.0,
+    "TRY": 558.0,
+    "GRAM18": 2462460.0,
+    "MESGHAL": 10667400.0,
     "XAU": {
-      "usd_per_ounce": 3676.0,
-      "local_per_ounce": 106052488.06,
-      "local_per_mesghal": 11076700.0,
-      "local_per_gram_18k": 2557250.0,
+      "usd_per_ounce": 3580.7,
+      "local_per_ounce": 102121423.31,
+      "local_per_mesghal": 10667400.0,
+      "local_per_gram_18k": 2462460.0,
       "mesghal_source": "ajax.json"
     },
     "FX": {
-      "EURUSD": 1.096014,
-      "AEDUSD": 0.276631,
-      "TRYUSD": 0.019792,
-      "XAUUSD": 3675.9961
+      "EURUSD": 1.08068,
+      "AEDUSD": 0.273797,
+      "TRYUSD": 0.019565,
+      "XAUUSD": 3580.6951
     }
   }
 }
