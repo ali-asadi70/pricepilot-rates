@@ -7,20 +7,20 @@
     "AED": 7909.2,
     "CNY": 4324.0,
     "TRY": 563.0,
-    "GRAM18": 2518470.0,
-    "MESGHAL": 10910500.0,
+    "GRAM18": 2493890.0,
+    "MESGHAL": 10803000.0,
     "XAU": {
-      "usd_per_ounce": 3600.41,
-      "local_per_ounce": 104444230.96,
-      "local_per_mesghal": 10910500.0,
-      "local_per_gram_18k": 2518470.0,
+      "usd_per_ounce": 3565.27,
+      "local_per_ounce": 103424866.34,
+      "local_per_mesghal": 10803000.0,
+      "local_per_gram_18k": 2493890.0,
       "mesghal_source": "ajax.json"
     },
     "FX": {
       "EURUSD": 1.072322,
       "AEDUSD": 0.272646,
       "TRYUSD": 0.019408,
-      "XAUUSD": 3600.4078
+      "XAUUSD": 3565.2682
     }
   }
 }
